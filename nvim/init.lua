@@ -1,0 +1,5 @@
+require("keymaps")
+require("options")
+require("config.lazy")
+require("lsp")
+require("themes")
