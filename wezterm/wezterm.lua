@@ -11,7 +11,7 @@ local config = wezterm.config_builder()
 local act = wezterm.action
 
 -- Shell
-config.default_prog = { "/bin/bash", "-i" }
+config.default_prog = { "/usr/bin/zsh", "-i" }
 
 -- Font
 config.font = wezterm.font_with_fallback({
