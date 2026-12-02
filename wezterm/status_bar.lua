@@ -3,7 +3,15 @@ local M = {}
 
 local function current_directory(window)
 	local cwd = window:active_pane():get_current_working_dir()
-	return cwd and cwd.file_path
+	local path = cwd and cwd.file_path
+	local home = wezterm.home_dir
+	if path == home then
+		return "~"
+	end
+	if path and path:sub(1, #home + 1) == home .. "/" then
+		return "~" .. path:sub(#home + 1)
+	end
+	return path
 end
 
 function M.setup(config)
