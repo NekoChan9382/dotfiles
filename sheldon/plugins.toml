@@ -13,8 +13,16 @@
 shell = "zsh"
 
 [plugins]
-
 # For example:
 #
 # [plugins.base16]
 # github = "chriskempson/base16-shell"
+
+[plugins.zsh-autosuggestions]
+github = "zsh-users/zsh-autosuggestions"
+
+[plugins.zsh-syntax-highlighting]
+github = "zsh-users/zsh-syntax-highlighting"
+
+[plugins.zsh-abbr]
+github = "olets/zsh-abbr"
