@@ -14,6 +14,8 @@ HISTSIZE=1000
 SAVEHIST=1000
 HISTFILE=~/.zsh_history
 
+# Load cargo
+source "$HOME/.cargo/env"
 
 # Load sheldon
 eval "$(sheldon source)"
