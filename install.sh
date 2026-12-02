@@ -48,7 +48,7 @@ install_link() {
     printf '%s -> %s\n' "$target_path" "$source_path"
 }
 
-mkdir -p "$config_dir/niri" "$config_dir/nvim" "$config_dir/waybar" "$config_dir/wezterm"
+mkdir -p "$config_dir/niri" "$config_dir/nvim" "$config_dir/sheldon" "$config_dir/waybar" "$config_dir/wezterm"
 
 install_link bash/.bashrc "$HOME"
 install_link bash/.bash_profile "$HOME"
@@ -60,4 +60,5 @@ install_link sheldon/plugins.toml "$config_dir/sheldon"
 install_link waybar/config.jsonc "$config_dir/waybar"
 install_link waybar/style.css "$config_dir/waybar"
 install_link wezterm/wezterm.lua "$config_dir/wezterm"
+install_link wezterm/status_bar.lua "$config_dir/wezterm"
 install_link zsh/.zshrc "$HOME"

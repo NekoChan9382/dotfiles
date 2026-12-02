@@ -46,7 +46,7 @@ config.initial_rows = 30
 -- Tab bar
 config.enable_tab_bar = true
 config.use_fancy_tab_bar = false
-config.hide_tab_bar_if_only_one_tab = true
+config.hide_tab_bar_if_only_one_tab = false
 config.tab_bar_at_bottom = true
 config.show_new_tab_button_in_tab_bar = false
 
@@ -99,5 +99,7 @@ config.keys = {
 		action = act.ActivatePaneDirection("Right"),
 	},
 }
+
+require("status_bar").setup(config)
 
 return config

@@ -16,7 +16,7 @@ sh install.sh
 | niri | `$XDG_CONFIG_HOME/niri/config.kdl` |
 | Neovim | `$XDG_CONFIG_HOME/nvim/` 内の `init.lua`、`lazy-lock.json`、`lua/` |
 | Waybar | `$XDG_CONFIG_HOME/waybar/` 内の `config.jsonc`、`style.css` |
-| WezTerm | `$XDG_CONFIG_HOME/wezterm/wezterm.lua` |
+| WezTerm | `$XDG_CONFIG_HOME/wezterm/` 内の `wezterm.lua`、`status_bar.lua` |
 
 `XDG_CONFIG_HOME` が未設定、空、または相対パスの場合は `~/.config` を使用します。各アプリは別途インストールしてください。
 
