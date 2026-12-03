@@ -27,6 +27,9 @@ github = "zsh-users/zsh-syntax-highlighting"
 [plugins.zsh-abbr]
 github = "olets/zsh-abbr"
 
-[plugins.pure]
-github = "sindresorhus/pure"
-use = ["async.zsh", "pure.zsh"]
+[plugins.starship]
+inline = '''
+if command -v starship >/dev/null 2>&1; then
+  eval "$(starship init zsh)"
+fi
+'''
